@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Carteira Virtual</string>
+
+    <string name="rotulo_saldo">Saldo em reais</string>
+    <string name="botao_depositar">Depositar</string>
+    <string name="botao_listar_recursos">Listar Recursos</string>
+    <string name="botao_converter">Converter</string>
+
+    <string name="titulo_deposito">Depositar R$</string>
+    <string name="titulo_recursos">Meus Recursos</string>
+    <string name="titulo_converter">Converter Recursos</string>
+</resources>
