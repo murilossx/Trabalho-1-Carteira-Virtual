@@ -6,7 +6,23 @@
     <string name="botao_listar_recursos">Listar Recursos</string>
     <string name="botao_converter">Converter</string>
 
+    <string name="erro_valor_vazio">Digite um valor</string>
+    <string name="erro_valor_invalido">Digite um valor maior que zero</string>
+
     <string name="titulo_deposito">Depositar R$</string>
+    <string name="saldo_atual">Saldo atual: %1$s</string>
+    <string name="hint_valor_deposito">Valor em R$</string>
+    <string name="deposito_realizado">Depósito de %1$s realizado</string>
+
     <string name="titulo_recursos">Meus Recursos</string>
+    <string name="recurso_nome">%1$s (%2$s)</string>
+
     <string name="titulo_converter">Converter Recursos</string>
+    <string name="rotulo_origem">De</string>
+    <string name="rotulo_destino">Para</string>
+    <string name="hint_valor_converter">Valor a converter</string>
+    <string name="erro_moedas_iguais">Escolha moedas diferentes</string>
+    <string name="erro_saldo_insuficiente">Saldo insuficiente em %1$s</string>
+    <string name="resultado_conversao">%1$s = %2$s</string>
+    <string name="erro_cotacao">Erro ao buscar a cotação. Verifique a internet e tente novamente.</string>
 </resources>
