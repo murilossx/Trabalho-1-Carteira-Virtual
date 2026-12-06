@@ -17,5 +17,27 @@
             android:text="@string/titulo_deposito"
             android:textSize="22sp"
             android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/tvSaldoAtual"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:textSize="18sp" />
+
+        <EditText
+            android:id="@+id/etValor"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:hint="@string/hint_valor_deposito"
+            android:inputType="numberDecimal" />
+
+        <Button
+            android:id="@+id/btnDepositar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:onClick="depositar"
+            android:text="@string/botao_depositar" />
     </LinearLayout>
 </LinearLayout>
